@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="GuardAI - agente de IA para AppSec e analise de vulnerabilidades">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="GuardAI - agente de IA para AppSec e analise de vulnerabilidades">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#050911"/>
       <stop offset="55%" stop-color="#08131f"/>
       <stop offset="100%" stop-color="#04070d"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="40%" r="62%">
+    <radialGradient id="glow" cx="50%" cy="38%" r="62%">
       <stop offset="0%" stop-color="#0f3a4d" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#08131f" stop-opacity="0"/>
     </radialGradient>
@@ -24,89 +24,167 @@
     <style>
       .rain { font-family: Consolas,"Courier New",monospace; font-size: 15px; fill: #56d4dd; }
       .col  { opacity: .16; animation: fall linear infinite; }
-      @keyframes fall { from { transform: translateY(-360px); } to { transform: translateY(360px); } }
-
+      @keyframes fall { from { transform: translateY(-420px); } to { transform: translateY(420px); } }
       .mono   { font-family: Consolas,"Courier New",monospace; }
       .kicker { font-family: Consolas,"Courier New",monospace; font-size: 15px; letter-spacing: 3px; fill: #56d4dd; }
-      .title  { font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-weight: 800; font-size: 70px; letter-spacing: 3px; }
-      .sub    { font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size: 17px; fill: #93b6bd; }
-      .lbl    { font-family: Consolas,"Courier New",monospace; font-size: 13px; letter-spacing: 2px; }
-
+      .title  { font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-weight: 800; font-size: 64px; letter-spacing: 3px; }
+      .sub    { font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size: 16px; fill: #93b6bd; }
+      .lbl    { font-family: Consolas,"Courier New",monospace; font-size: 14px; letter-spacing: 2px; }
       .gA { fill: #56d4dd; opacity: .75; animation: gA 5s steps(1) infinite; }
       .gB { fill: #ff5f9e; opacity: .75; animation: gB 5s steps(1) infinite; }
       @keyframes gA { 0%,90%,100% { transform: translate(0,0); } 92% { transform: translate(-4px,1px); } 95% { transform: translate(3px,-1px); } }
       @keyframes gB { 0%,90%,100% { transform: translate(0,0); } 92% { transform: translate(4px,-1px); } 95% { transform: translate(-3px,1px); } }
-
-      .pulse { animation: pulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      @keyframes pulse { 0%,100% { opacity: .75; } 50% { opacity: 1; } }
-
-      .scan { fill: #56d4dd; opacity: .16; animation: scan 6s linear infinite; }
-      @keyframes scan { from { transform: translateY(0); } to { transform: translateY(320px); } }
-
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { opacity: .6; } 50% { opacity: 1; } }
+      .scan { fill: #56d4dd; opacity: .15; animation: scan 6s linear infinite; }
+      @keyframes scan { from { transform: translateY(0); } to { transform: translateY(430px); } }
       .cursor { fill: #7ee787; animation: blink 1s steps(1) infinite; }
       @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
-
-      .prompt { fill: #7ee787; } .cmd { fill: #e6edf3; } .res { fill: #8b949e; }
-      .hi { fill: #f0883e; } .md { fill: #e3b341; }
+      .prompt { fill: #7ee787; } .cmd { fill: #e6edf3; }
     </style>
   </defs>
+  <rect width="1000" height="430" fill="url(#bg)"/>
+  <rect width="1000" height="430" fill="url(#glow)"/>
+  <rect width="1000" height="430" fill="url(#grid)" opacity="0.5"/>
 
-  <rect width="1000" height="320" fill="url(#bg)"/>
-  <rect width="1000" height="320" fill="url(#glow)"/>
-  <rect width="1000" height="320" fill="url(#grid)" opacity="0.55"/>
-  <!-- chuva de binarios -->
   <g class="rain">
-    <text class="col" x="60"  y="-20" style="animation-duration:9s;animation-delay:-2s">1<tspan x="60"  dy="18">0</tspan><tspan x="60"  dy="18">1</tspan><tspan x="60"  dy="18">1</tspan><tspan x="60"  dy="18">0</tspan><tspan x="60"  dy="18">1</tspan><tspan x="60"  dy="18">0</tspan><tspan x="60"  dy="18">1</tspan><tspan x="60"  dy="18">0</tspan><tspan x="60"  dy="18">0</tspan><tspan x="60"  dy="18">1</tspan></text>
-    <text class="col" x="170" y="-20" style="animation-duration:12s;animation-delay:-6s">0<tspan x="170" dy="18">1</tspan><tspan x="170" dy="18">0</tspan><tspan x="170" dy="18">0</tspan><tspan x="170" dy="18">1</tspan><tspan x="170" dy="18">1</tspan><tspan x="170" dy="18">0</tspan><tspan x="170" dy="18">1</tspan><tspan x="170" dy="18">0</tspan><tspan x="170" dy="18">1</tspan></text>
-    <text class="col" x="290" y="-20" style="animation-duration:8s;animation-delay:-4s">1<tspan x="290" dy="18">1</tspan><tspan x="290" dy="18">0</tspan><tspan x="290" dy="18">1</tspan><tspan x="290" dy="18">0</tspan><tspan x="290" dy="18">0</tspan><tspan x="290" dy="18">1</tspan><tspan x="290" dy="18">1</tspan><tspan x="290" dy="18">0</tspan></text>
-    <text class="col" x="410" y="-20" style="animation-duration:11s;animation-delay:-1s">0<tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">1</tspan></text>
-    <text class="col" x="530" y="-20" style="animation-duration:10s;animation-delay:-7s">1<tspan x="530" dy="18">0</tspan><tspan x="530" dy="18">1</tspan><tspan x="530" dy="18">0</tspan><tspan x="530" dy="18">1</tspan><tspan x="530" dy="18">1</tspan><tspan x="530" dy="18">0</tspan><tspan x="530" dy="18">1</tspan><tspan x="530" dy="18">0</tspan><tspan x="530" dy="18">1</tspan></text>
-    <text class="col" x="650" y="-20" style="animation-duration:9.5s;animation-delay:-3.5s">0<tspan x="650" dy="18">1</tspan><tspan x="650" dy="18">1</tspan><tspan x="650" dy="18">0</tspan><tspan x="650" dy="18">0</tspan><tspan x="650" dy="18">1</tspan><tspan x="650" dy="18">0</tspan><tspan x="650" dy="18">1</tspan><tspan x="650" dy="18">1</tspan><tspan x="650" dy="18">0</tspan></text>
-    <text class="col" x="770" y="-20" style="animation-duration:13s;animation-delay:-5s">1<tspan x="770" dy="18">1</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">1</tspan><tspan x="770" dy="18">1</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">1</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">1</tspan></text>
-    <text class="col" x="890" y="-20" style="animation-duration:8.5s;animation-delay:-2.5s">0<tspan x="890" dy="18">0</tspan><tspan x="890" dy="18">1</tspan><tspan x="890" dy="18">0</tspan><tspan x="890" dy="18">1</tspan><tspan x="890" dy="18">1</tspan><tspan x="890" dy="18">0</tspan><tspan x="890" dy="18">0</tspan><tspan x="890" dy="18">1</tspan><tspan x="890" dy="18">0</tspan></text>
+    <text class="col" x="70" y="-20" style="animation-duration:8.0s;animation-delay:-0.0s">1<tspan x="70" dy="18">0</tspan><tspan x="70" dy="18">1</tspan><tspan x="70" dy="18">1</tspan><tspan x="70" dy="18">0</tspan><tspan x="70" dy="18">1</tspan><tspan x="70" dy="18">0</tspan><tspan x="70" dy="18">1</tspan><tspan x="70" dy="18">0</tspan><tspan x="70" dy="18">0</tspan><tspan x="70" dy="18">1</tspan></text>
+    <text class="col" x="190" y="-20" style="animation-duration:9.3s;animation-delay:-0.9s">1<tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">1</tspan><tspan x="190" dy="18">1</tspan><tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">1</tspan><tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">1</tspan><tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">1</tspan></text>
+    <text class="col" x="310" y="-20" style="animation-duration:10.6s;animation-delay:-1.8s">1<tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">1</tspan></text>
+    <text class="col" x="430" y="-20" style="animation-duration:11.9s;animation-delay:-2.7s">1<tspan x="430" dy="18">0</tspan><tspan x="430" dy="18">1</tspan><tspan x="430" dy="18">1</tspan><tspan x="430" dy="18">0</tspan><tspan x="430" dy="18">1</tspan><tspan x="430" dy="18">0</tspan><tspan x="430" dy="18">1</tspan><tspan x="430" dy="18">0</tspan><tspan x="430" dy="18">0</tspan><tspan x="430" dy="18">1</tspan></text>
+    <text class="col" x="550" y="-20" style="animation-duration:8.0s;animation-delay:-3.6s">1<tspan x="550" dy="18">0</tspan><tspan x="550" dy="18">1</tspan><tspan x="550" dy="18">1</tspan><tspan x="550" dy="18">0</tspan><tspan x="550" dy="18">1</tspan><tspan x="550" dy="18">0</tspan><tspan x="550" dy="18">1</tspan><tspan x="550" dy="18">0</tspan><tspan x="550" dy="18">0</tspan><tspan x="550" dy="18">1</tspan></text>
+    <text class="col" x="670" y="-20" style="animation-duration:9.3s;animation-delay:-4.5s">1<tspan x="670" dy="18">0</tspan><tspan x="670" dy="18">1</tspan><tspan x="670" dy="18">1</tspan><tspan x="670" dy="18">0</tspan><tspan x="670" dy="18">1</tspan><tspan x="670" dy="18">0</tspan><tspan x="670" dy="18">1</tspan><tspan x="670" dy="18">0</tspan><tspan x="670" dy="18">0</tspan><tspan x="670" dy="18">1</tspan></text>
+    <text class="col" x="790" y="-20" style="animation-duration:10.6s;animation-delay:-5.4s">1<tspan x="790" dy="18">0</tspan><tspan x="790" dy="18">1</tspan><tspan x="790" dy="18">1</tspan><tspan x="790" dy="18">0</tspan><tspan x="790" dy="18">1</tspan><tspan x="790" dy="18">0</tspan><tspan x="790" dy="18">1</tspan><tspan x="790" dy="18">0</tspan><tspan x="790" dy="18">0</tspan><tspan x="790" dy="18">1</tspan></text>
+    <text class="col" x="910" y="-20" style="animation-duration:11.9s;animation-delay:-6.3s">1<tspan x="910" dy="18">0</tspan><tspan x="910" dy="18">1</tspan><tspan x="910" dy="18">1</tspan><tspan x="910" dy="18">0</tspan><tspan x="910" dy="18">1</tspan><tspan x="910" dy="18">0</tspan><tspan x="910" dy="18">1</tspan><tspan x="910" dy="18">0</tspan><tspan x="910" dy="18">0</tspan><tspan x="910" dy="18">1</tspan></text>
   </g>
-  <!-- molduras de acento + varredura -->
   <rect x="0" y="0" width="1000" height="5" fill="url(#accent)" opacity="0.85"/>
-  <rect x="0" y="315" width="1000" height="5" fill="url(#accent)" opacity="0.85"/>
+  <rect x="0" y="425" width="1000" height="5" fill="url(#accent)" opacity="0.85"/>
   <rect class="scan" x="0" y="0" width="1000" height="2.5"/>
 
-  <!-- icone: escudo (AppSec) -->
-  <circle cx="140" cy="150" r="72" fill="#56d4dd" opacity="0.07"/>
-  <g class="pulse" transform="translate(140,150)" stroke="#56d4dd" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
-    <path d="M0 -34 L28 -22 V4 C28 24 12 36 0 42 C-12 36 -28 24 -28 4 V-22 Z"/>
-    <path d="M-11 2 L-2 12 L14 -8"/>
-  </g>
-  <text class="lbl" x="140" y="230" text-anchor="middle" fill="#56d4dd">APPSEC</text>
+  <text class="kicker" x="500" y="44" text-anchor="middle">// AGENTE DE IA · APPSEC · ANÁLISE DE VULNERABILIDADES</text>
+  <text class="title gA" x="500" y="112" text-anchor="middle">GuardAI</text>
+  <text class="title gB" x="500" y="112" text-anchor="middle">GuardAI</text>
+  <text class="title" x="500" y="112" text-anchor="middle" fill="url(#titleGrad)">GuardAI</text>
+  <text class="sub" x="500" y="146" text-anchor="middle">Encontra, entende e corrige falhas de segurança no seu código</text>
 
-  <!-- icone: bug (vulnerabilidades) -->
-  <circle cx="860" cy="150" r="72" fill="#ff5f9e" opacity="0.07"/>
-  <g transform="translate(860,150)" stroke="#ff5f9e" stroke-width="5" fill="none" stroke-linecap="round">
-    <ellipse cx="0" cy="8" rx="22" ry="28"/>
-    <circle cx="0" cy="-28" r="12" fill="#ff5f9e" fill-opacity="0.15"/>
-    <line x1="-9" y1="-38" x2="-18" y2="-48"/>
-    <line x1="9" y1="-38" x2="18" y2="-48"/>
-    <line x1="-22" y1="-8" x2="-42" y2="-16"/>
-    <line x1="-22" y1="8" x2="-45" y2="8"/>
-    <line x1="-22" y1="24" x2="-42" y2="32"/>
-    <line x1="22" y1="-8" x2="42" y2="-16"/>
-    <line x1="22" y1="8" x2="45" y2="8"/>
-    <line x1="22" y1="24" x2="42" y2="32"/>
-    <line x1="0" y1="-16" x2="0" y2="36"/>
+  <g class="pulse" stroke="#56d4dd" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="330" y1="300" x2="364" y2="300"/><polyline points="356,291 370,300 356,309"/>
+    <line x1="600" y1="300" x2="634" y2="300"/><polyline points="626,291 640,300 626,309"/>
   </g>
-  <text class="lbl" x="860" y="230" text-anchor="middle" fill="#ff5f9e">VULNERABILIDADES</text>
-  <!-- kicker / titulo / subtitulo -->
-  <text class="kicker" x="500" y="102" text-anchor="middle">// AGENTE DE IA · APPSEC · ANÁLISE DE VULNERABILIDADES</text>
-  <text class="title gA" x="500" y="168" text-anchor="middle">GuardAI</text>
-  <text class="title gB" x="500" y="168" text-anchor="middle">GuardAI</text>
-  <text class="title" x="500" y="168" text-anchor="middle" fill="url(#titleGrad)">GuardAI</text>
-  <text class="sub" x="500" y="202" text-anchor="middle">Encontra, entende e corrige falhas de segurança no seu código</text>
-
-  <!-- painel de chat do agente -->
-  <rect x="150" y="232" width="700" height="64" rx="12" fill="#080d14" fill-opacity="0.94" stroke="#1d3440" stroke-width="2"/>
-  <text class="mono prompt" x="172" y="258">user@guard:~$ <tspan class="cmd">revisa a segurança de login.py</tspan></text>
-  <text class="mono" x="172" y="284"><tspan fill="#56d4dd">guardai&gt; </tspan><tspan class="res">[+] SQL injection (</tspan><tspan class="hi">alto</tspan><tspan class="res">) · rate limit ausente (</tspan><tspan class="md">médio</tspan><tspan class="res">)</tspan></text>
-  <rect class="cursor" x="742" y="270" width="9" height="16"/>
+<rect x="207" y="186" width="36" height="9" fill="#2b2f3a"/>
+<rect x="198" y="195" width="54" height="9" fill="#2b2f3a"/>
+<rect x="198" y="204" width="9" height="9" fill="#2b2f3a"/>
+<rect x="207" y="204" width="36" height="9" fill="#f2c79b"/>
+<rect x="243" y="204" width="9" height="9" fill="#2b2f3a"/>
+<rect x="198" y="213" width="9" height="9" fill="#2b2f3a"/>
+<rect x="207" y="213" width="9" height="9" fill="#f2c79b"/>
+<rect x="216" y="213" width="9" height="9" fill="#141821"/>
+<rect x="225" y="213" width="9" height="9" fill="#f2c79b"/>
+<rect x="234" y="213" width="9" height="9" fill="#141821"/>
+<rect x="243" y="213" width="9" height="9" fill="#2b2f3a"/>
+<rect x="198" y="222" width="9" height="9" fill="#2b2f3a"/>
+<rect x="207" y="222" width="36" height="9" fill="#f2c79b"/>
+<rect x="243" y="222" width="9" height="9" fill="#2b2f3a"/>
+<rect x="207" y="231" width="36" height="9" fill="#f2c79b"/>
+<rect x="189" y="240" width="72" height="9" fill="#3b82f6"/>
+<rect x="180" y="249" width="90" height="9" fill="#3b82f6"/>
+<rect x="180" y="258" width="18" height="9" fill="#3b82f6"/>
+<rect x="198" y="258" width="54" height="9" fill="#a5f3fc"/>
+<rect x="252" y="258" width="18" height="9" fill="#3b82f6"/>
+<rect x="180" y="267" width="18" height="9" fill="#3b82f6"/>
+<rect x="198" y="267" width="54" height="9" fill="#a5f3fc"/>
+<rect x="252" y="267" width="18" height="9" fill="#3b82f6"/>
+<rect x="180" y="276" width="90" height="9" fill="#64748b"/>
+<rect x="189" y="285" width="72" height="9" fill="#3b82f6"/>
+<rect x="198" y="294" width="18" height="9" fill="#232833"/>
+<rect x="234" y="294" width="18" height="9" fill="#232833"/>
+<rect x="198" y="303" width="18" height="9" fill="#232833"/>
+<rect x="234" y="303" width="18" height="9" fill="#232833"/>
+<rect x="198" y="312" width="18" height="9" fill="#232833"/>
+<rect x="234" y="312" width="18" height="9" fill="#232833"/>
+<rect x="198" y="321" width="18" height="9" fill="#0f1319"/>
+<rect x="234" y="321" width="18" height="9" fill="#0f1319"/>
+<rect x="455" y="231" width="9" height="9" fill="#5b1414"/>
+<rect x="536" y="231" width="9" height="9" fill="#5b1414"/>
+<rect x="455" y="240" width="9" height="9" fill="#5b1414"/>
+<rect x="536" y="240" width="9" height="9" fill="#5b1414"/>
+<rect x="464" y="249" width="9" height="9" fill="#5b1414"/>
+<rect x="527" y="249" width="9" height="9" fill="#5b1414"/>
+<rect x="464" y="258" width="72" height="9" fill="#ef4444"/>
+<rect x="455" y="267" width="90" height="9" fill="#ef4444"/>
+<rect x="455" y="276" width="9" height="9" fill="#ef4444"/>
+<rect x="464" y="276" width="18" height="9" fill="#f8fafc"/>
+<rect x="482" y="276" width="36" height="9" fill="#ef4444"/>
+<rect x="518" y="276" width="18" height="9" fill="#f8fafc"/>
+<rect x="536" y="276" width="9" height="9" fill="#ef4444"/>
+<rect x="455" y="285" width="9" height="9" fill="#ef4444"/>
+<rect x="464" y="285" width="18" height="9" fill="#f8fafc"/>
+<rect x="482" y="285" width="36" height="9" fill="#ef4444"/>
+<rect x="518" y="285" width="18" height="9" fill="#f8fafc"/>
+<rect x="536" y="285" width="9" height="9" fill="#ef4444"/>
+<rect x="455" y="294" width="90" height="9" fill="#ef4444"/>
+<rect x="464" y="303" width="72" height="9" fill="#ef4444"/>
+<rect x="455" y="312" width="9" height="9" fill="#5b1414"/>
+<rect x="473" y="312" width="54" height="9" fill="#ef4444"/>
+<rect x="536" y="312" width="9" height="9" fill="#5b1414"/>
+<rect x="455" y="321" width="9" height="9" fill="#5b1414"/>
+<rect x="536" y="321" width="9" height="9" fill="#5b1414"/>
+<rect x="734" y="186" width="72" height="9" fill="#3a4657"/>
+<rect x="725" y="195" width="90" height="9" fill="#3a4657"/>
+<rect x="725" y="204" width="9" height="9" fill="#3a4657"/>
+<rect x="734" y="204" width="72" height="9" fill="#56d4dd"/>
+<rect x="806" y="204" width="9" height="9" fill="#3a4657"/>
+<rect x="725" y="213" width="9" height="9" fill="#3a4657"/>
+<rect x="734" y="213" width="72" height="9" fill="#56d4dd"/>
+<rect x="806" y="213" width="9" height="9" fill="#3a4657"/>
+<rect x="725" y="222" width="90" height="9" fill="#3a4657"/>
+<rect x="734" y="231" width="72" height="9" fill="#3a4657"/>
+<rect x="725" y="240" width="90" height="9" fill="#3a4657"/>
+<rect x="716" y="249" width="108" height="9" fill="#3a4657"/>
+<rect x="716" y="258" width="27" height="9" fill="#3a4657"/>
+<rect x="743" y="258" width="54" height="9" fill="#56d4dd"/>
+<rect x="797" y="258" width="27" height="9" fill="#3a4657"/>
+<rect x="716" y="267" width="27" height="9" fill="#3a4657"/>
+<rect x="743" y="267" width="54" height="9" fill="#56d4dd"/>
+<rect x="797" y="267" width="27" height="9" fill="#3a4657"/>
+<rect x="716" y="276" width="108" height="9" fill="#3a4657"/>
+<rect x="716" y="285" width="18" height="9" fill="#3a4657"/>
+<rect x="743" y="285" width="54" height="9" fill="#3a4657"/>
+<rect x="806" y="285" width="18" height="9" fill="#3a4657"/>
+<rect x="725" y="294" width="18" height="9" fill="#3a4657"/>
+<rect x="797" y="294" width="18" height="9" fill="#3a4657"/>
+<rect x="725" y="303" width="18" height="9" fill="#3a4657"/>
+<rect x="797" y="303" width="18" height="9" fill="#3a4657"/>
+<rect x="725" y="312" width="18" height="9" fill="#3a4657"/>
+<rect x="797" y="312" width="18" height="9" fill="#3a4657"/>
+<rect x="716" y="321" width="27" height="9" fill="#3a4657"/>
+<rect x="797" y="321" width="27" height="9" fill="#3a4657"/>
+<rect x="852" y="222" width="72" height="9" fill="#56d4dd"/>
+<rect x="843" y="231" width="90" height="9" fill="#56d4dd"/>
+<rect x="843" y="240" width="90" height="9" fill="#56d4dd"/>
+<rect x="843" y="249" width="27" height="9" fill="#56d4dd"/>
+<rect x="870" y="249" width="9" height="9" fill="#f8fafc"/>
+<rect x="879" y="249" width="18" height="9" fill="#56d4dd"/>
+<rect x="897" y="249" width="9" height="9" fill="#f8fafc"/>
+<rect x="906" y="249" width="27" height="9" fill="#56d4dd"/>
+<rect x="843" y="258" width="27" height="9" fill="#56d4dd"/>
+<rect x="870" y="258" width="9" height="9" fill="#f8fafc"/>
+<rect x="879" y="258" width="18" height="9" fill="#56d4dd"/>
+<rect x="897" y="258" width="9" height="9" fill="#f8fafc"/>
+<rect x="906" y="258" width="27" height="9" fill="#56d4dd"/>
+<rect x="843" y="267" width="36" height="9" fill="#56d4dd"/>
+<rect x="879" y="267" width="18" height="9" fill="#f8fafc"/>
+<rect x="897" y="267" width="36" height="9" fill="#56d4dd"/>
+<rect x="843" y="276" width="90" height="9" fill="#56d4dd"/>
+<rect x="843" y="285" width="90" height="9" fill="#56d4dd"/>
+<rect x="852" y="294" width="72" height="9" fill="#56d4dd"/>
+<rect x="861" y="303" width="54" height="9" fill="#56d4dd"/>
+<rect x="870" y="312" width="36" height="9" fill="#56d4dd"/>
+<rect x="879" y="321" width="18" height="9" fill="#56d4dd"/>
+  <text class="lbl" x="225" y="362" text-anchor="middle" fill="#93b6bd">codigo novo</text>
+  <text class="lbl" x="500" y="362" text-anchor="middle" fill="#ff5f9e">surge a falha</text>
+  <text class="lbl" x="785" y="362" text-anchor="middle" fill="#56d4dd">GuardAI cuida</text>
+  <rect x="150" y="372" width="700" height="42" rx="10" fill="#080d14" fill-opacity="0.94" stroke="#1d3440" stroke-width="2"/>
+  <text class="mono prompt" x="172" y="399">user@guard:~$ <tspan class="cmd">revisa a segurança de login.py</tspan></text>
+  <rect class="cursor" x="608" y="386" width="9" height="16"/>
 </svg>
-
-
-
