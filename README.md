@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.svg" alt="GuardAI — agente de IA para AppSec e análise de vulnerabilidades" width="100%">
+</p>
+
 # 🛡️ GuardAI
 
 > Agente de IA para cibersegurança e análise de vulnerabilidades.
