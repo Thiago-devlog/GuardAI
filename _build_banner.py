@@ -101,6 +101,45 @@ def rects(rows, ox, oy, px, pal):
     return out
 
 
+def build():
+    px, ground = 9, 330
+    scenes = [(DEV, 225), (BUG, 500), (ROBOT, 770)]
+    body = []
+    for rows, cx in scenes:
+        w = len(rows[0]) * px
+        body += rects(rows, cx - w // 2, ground - len(rows) * px, px, PAL)
+    body += rects(SHIELD, 843, ground - len(SHIELD) * px, px, PAL)
+
+    mid = '''
+  <rect x="0" y="0" width="1000" height="5" fill="url(#accent)" opacity="0.85"/>
+  <rect x="0" y="425" width="1000" height="5" fill="url(#accent)" opacity="0.85"/>
+  <rect class="scan" x="0" y="0" width="1000" height="2.5"/>
+
+  <text class="kicker" x="500" y="44" text-anchor="middle">// AGENTE DE IA · APPSEC · ANÁLISE DE VULNERABILIDADES</text>
+  <text class="title gA" x="500" y="112" text-anchor="middle">GuardAI</text>
+  <text class="title gB" x="500" y="112" text-anchor="middle">GuardAI</text>
+  <text class="title" x="500" y="112" text-anchor="middle" fill="url(#titleGrad)">GuardAI</text>
+  <text class="sub" x="500" y="146" text-anchor="middle">Encontra, entende e corrige falhas de segurança no seu código</text>
+
+  <g class="pulse" stroke="#56d4dd" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="330" y1="300" x2="364" y2="300"/><polyline points="356,291 370,300 356,309"/>
+    <line x1="600" y1="300" x2="634" y2="300"/><polyline points="626,291 640,300 626,309"/>
+  </g>
+'''
+    tail = [
+        '  <text class="lbl" x="225" y="362" text-anchor="middle" fill="#93b6bd">codigo novo</text>',
+        '  <text class="lbl" x="500" y="362" text-anchor="middle" fill="#ff5f9e">surge a falha</text>',
+        '  <text class="lbl" x="785" y="362" text-anchor="middle" fill="#56d4dd">GuardAI cuida</text>',
+        '  <rect x="150" y="372" width="700" height="42" rx="10" fill="#080d14" fill-opacity="0.94" stroke="#1d3440" stroke-width="2"/>',
+        '  <text class="mono prompt" x="172" y="399">user@guard:~$ <tspan class="cmd">revisa a segurança de login.py</tspan></text>',
+        '  <rect class="cursor" x="608" y="386" width="9" height="16"/>',
+        "</svg>",
+    ]
+    conteudo = HEADER + "\n" + rain_group() + mid + "\n".join(body + tail) + "\n"
+    BANNER.write_text(conteudo, encoding="utf-8")
+    print("banner ->", BANNER)
+
+
 def preview():
     px = 14
     pad = 20
